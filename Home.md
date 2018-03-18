@@ -6,6 +6,12 @@ A game where the player has to navigate through a dungeon. The player must take 
 
 ***
 
+JNotepad:
+
+A Java GUI that implements the windows version of Notepad. I  
+
+***
+
 Rock, Paper, Scissors:
 
 A simple game of rock, paper, and scissors. It is user vs computer and the program also keeps track of the score to see who is winning and losing. 
