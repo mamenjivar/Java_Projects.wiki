@@ -1,5 +1,11 @@
 Welcome to the Java_Projects wiki!
 
+Escape The Dungeon:
+
+A game where the player has to navigate through a dungeon. The player must take a total of 10 steps in order to exit the dungeon. Along the way, the player will encounter enemies that will try to kill the player. The player will have a total of three options to choose from, pistol, rifle, shotgun and utilize those weapons to defend itself and escape. There will be power ups throughout each encounter to help increase the chances of survival.
+
+***
+
 Rock, Paper, Scissors:
 
 A simple game of rock, paper, and scissors. It is user vs computer and the program also keeps track of the score to see who is winning and losing. 
