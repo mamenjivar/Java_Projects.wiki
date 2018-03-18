@@ -8,7 +8,7 @@ A game where the player has to navigate through a dungeon. The player must take 
 
 JCalculator:
 
-A simple calculator that performs basic arithmetic. 
+A Java GUI calculator that performs basic arithmetic. 
 
 ***
 
